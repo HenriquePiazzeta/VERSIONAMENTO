@@ -75,5 +75,7 @@ const itens = [
 ];
 
 console.log(finalizarCompra(itens, "DESC10"));
-
-// TODO: adicionar os demais cenarios de teste.
+console.log(finalizarCompra(itens, "DESC20"));
+console.log(finalizarCompra(itens, "FRETEGRATIS"));
+console.log(finalizarCompra(itens, "INVALIDO"));
+;
