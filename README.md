@@ -24,7 +24,7 @@ O projeto possui algumas funções principais:
 Durante o desenvolvimento, utilizamos:
 
 - JavaScript
-- Node.js
+- Jscode
 - Git
 - GitHub
 
